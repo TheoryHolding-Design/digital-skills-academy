@@ -1,0 +1,9 @@
+# Redirect Cloudflare Pages.
+# Sintassi: /from /to STATUS
+# Riferimenti: https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Esempio: forza dominio canonico (de-commentare e adattare quando attivi il dominio prod)
+# https://www.zerotooneacademy.it/* https://zerotooneacademy.it/:splat 301!
+
+# Ancore d’ammissione legacy (rimuovere se non usate)
+# /candidati /#ammissione 301
